@@ -147,3 +147,28 @@ python src/sales_analysis.py
 - SQL Integration
 - Streamlit Web App
 - Predictive Sales Forecasting
+
+- ---
+
+# Author
+
+## Created By
+**Utsav Gangadiya**
+
+## Contact Information
+
+- Email: utsavgangadiya886@gmail.com
+- LinkedIn: [Utsav Gangadiya](https://www.linkedin.com/in/utsav-gangadiya-6b8587329/)
+
+---
+
+# Connect With Me
+
+Feel free to connect with me for:
+- Data Analysis Projects
+- Python Development
+- Business Intelligence
+- Internship Opportunities
+- Collaboration & Learning
+
+---
