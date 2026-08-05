@@ -139,15 +139,6 @@ pip install -r requirements.txt
 python src/sales_analysis.py
 ```
 
----
-
-# Future Improvements
-
-- Power BI Dashboard
-- SQL Integration
-- Streamlit Web App
-- Predictive Sales Forecasting
-
 - ---
 
 # Author
