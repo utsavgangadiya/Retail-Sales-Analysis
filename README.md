@@ -158,8 +158,6 @@ python src/sales_analysis.py
 Feel free to connect with me for:
 - Data Analysis Projects
 - Python Development
-- Business Intelligence
-- Internship Opportunities
 - Collaboration & Learning
 
 ---
